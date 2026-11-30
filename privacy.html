@@ -23,24 +23,30 @@
 <main>
   <section lang="vi">
     <h1>Chính sách quyền riêng tư</h1>
-    <p class="updated">Cập nhật lần cuối: 12/11/2026</p>
+    <p class="updated">Cập nhật lần cuối: 30/11/2026</p>
 
-    <p class="summary"><strong>Từ Điển Kinh Thánh không thu thập dữ liệu nào.</strong> Từ điển, yêu thích và lịch sử tra cứu chỉ nằm trên máy của bạn.</p>
+    <p class="summary"><strong>Từ Điển Kinh Thánh chỉ nhận một thứ: giờ lễ bạn tự góp.</strong> Từ điển, yêu thích, lịch sử tra cứu và vị trí của bạn chỉ nằm trên máy.</p>
 
     <h2>Dữ liệu của bạn nằm ở đâu</h2>
     <ul>
-      <li>Không tài khoản, không máy chủ. Ứng dụng không có dòng mã mạng nào, không dùng SDK phân tích hay quảng cáo, không theo dõi.</li>
+      <li>Không tài khoản riêng của ứng dụng, không SDK phân tích hay quảng cáo, không theo dõi. Từ điển và danh sách nhà thờ dùng được khi không có mạng.</li>
+      <li>Vị trí (chỉ trong "Nhà thờ quanh đây", khi bạn cho phép) được dùng ngay trên máy để tính khoảng cách; không lưu, không gửi đi.</li>
       <li>Yêu thích, lịch sử tra cứu và các lựa chọn giao diện, cỡ chữ, phông chữ nằm trong bộ nhớ của ứng dụng trên máy (và trong bản sao lưu máy của chính bạn).</li>
     </ul>
 
     <h2>Khi nào dữ liệu rời khỏi máy</h2>
     <ul>
-      <li>Chỉ khi chính bạn chạm Chia sẻ ở một thuật ngữ: chữ của thuật ngữ đó đi qua bảng chia sẻ của iOS, tới nơi bạn chọn.</li>
+      <li>Khi chính bạn chạm Chia sẻ ở một thuật ngữ: chữ của thuật ngữ đó đi qua bảng chia sẻ của iOS, tới nơi bạn chọn.</li>
+      <li>Khi bạn mở trang một nhà thờ: ứng dụng hỏi iCloud (CloudKit của Apple) giờ lễ đã duyệt của nhà thờ ấy; không gửi gì về bạn.</li>
+      <li>Khi bạn mở Cài đặt hay Giới thiệu: ứng dụng hỏi iCloud tài khoản nầy có được giao việc duyệt giờ lễ không, và lấy mã ẩn danh của bạn để hiện ở màn Giới thiệu. Mã ấy chỉ tới người khác nếu chính bạn sao chép và gửi đi.</li>
+      <li>Khi bạn chạm "Góp giờ lễ" hay "Báo giờ sai": giờ lễ hoặc lý do báo cáo, mã nhà thờ, và một mã người dùng ẩn danh do iCloud cấp được lưu trong cơ sở dữ liệu CloudKit của ứng dụng để người quản lý duyệt. Không có tên, email hay số điện thoại của bạn. Mã ẩn danh chỉ dùng để chặn người gửi nội dung sai cố ý. Người duyệt là nhà phát triển và một vài người được nhà phát triển mời.</li>
+      <li>Giờ lễ đã duyệt (mã nhà thờ, giờ, ngày duyệt; không có mã người gửi) có thể được người duyệt xuất ra một file để sao lưu.</li>
     </ul>
 
     <h2>Xoá dữ liệu</h2>
     <ul>
       <li>Cài đặt → Xóa lịch sử tra cứu xoá lịch sử. Xoá ứng dụng xoá mọi thứ ứng dụng lưu trên máy.</li>
+      <li>Giờ lễ bạn đã góp nằm trong CloudKit nên không mất khi xoá ứng dụng. Muốn xoá, gửi email cho chúng tôi kèm tên nhà thờ và "Mã ẩn danh iCloud" ở màn Giới thiệu.</li>
     </ul>
 
     <h2>Thay đổi và liên hệ</h2>
@@ -49,24 +55,30 @@
 
   <section lang="en" id="en">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 2026-11-12</p>
+    <p class="updated">Last updated: 2026-11-30</p>
 
-    <p class="summary"><strong>Từ Điển Kinh Thánh collects no data.</strong> The dictionary, your favourites and your lookup history stay on your phone.</p>
+    <p class="summary"><strong>Từ Điển Kinh Thánh receives one thing only: mass times you choose to contribute.</strong> The dictionary, your favourites, your lookup history and your location stay on your phone.</p>
 
     <h2>Where your data is</h2>
     <ul>
-      <li>No account, no server. The app contains no networking code, no analytics or advertising SDK, and no tracking.</li>
+      <li>No app account, no analytics or advertising SDK, no tracking. The dictionary and the church list work offline.</li>
+      <li>Location (only in "Nhà thờ quanh đây", when you allow it) is used on the device to sort by distance; it is not stored or sent.</li>
       <li>Favourites, lookup history and the appearance, text size and typeface choices are stored in the app's own storage on the device (and in your own device backup).</li>
     </ul>
 
     <h2>When data leaves your device</h2>
     <ul>
-      <li>Only when you tap Share on a term: that term's text goes through the iOS share sheet to the place you choose.</li>
+      <li>When you tap Share on a term: that term's text goes through the iOS share sheet to the place you choose.</li>
+      <li>When you open a church: the app asks iCloud (Apple's CloudKit) for that church's approved mass times; nothing about you is sent.</li>
+      <li>When you open Settings or About: the app asks iCloud whether this account was given the job of reviewing mass times, and fetches your anonymous id to show it in About. Nobody else receives that id unless you copy and send it yourself.</li>
+      <li>When you tap "Góp giờ lễ" (contribute) or "Báo giờ sai" (report): the times or the report reason, the church id and an anonymous user id issued by iCloud are stored in the app's CloudKit database for review. No name, email or phone number. The anonymous id is used only to block someone who sends false content on purpose. The reviewers are the developer and a few people the developer invites.</li>
+      <li>Approved mass times (church id, times, approval date; no contributor id) may be exported by a reviewer to a backup file.</li>
     </ul>
 
     <h2>Deleting your data</h2>
     <ul>
       <li>Settings → "Xóa lịch sử tra cứu" (Clear lookup history) removes the history. Deleting the app removes everything it stores on the device.</li>
+      <li>Mass times you contributed are in CloudKit and stay when the app is deleted. To have them removed, email us the church name and the "Mã ẩn danh iCloud" (anonymous iCloud id) shown in About.</li>
     </ul>
 
     <h2>Changes and contact</h2>
